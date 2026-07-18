@@ -33,3 +33,22 @@ Evaluated and calculated operational accuracy and Area Under the Curve (AUC) acr
 1. Download the script `audit_risk_analytics.R`.
 2. Ensure `audit_risk.csv` and `trial.csv` datasets are set up in your working directory.
 3. Execute the script to evaluate metrics summary and model comparison tables (`model_results`).
+
+##  Results
+<img width="750" height="750" alt="image" src="https://github.com/user-attachments/assets/5ea15ad2-f1e3-4630-a2f5-8fbe4d2466ec" />
+<p align=center> Correlation heatmap </p>
+
+<img width="750" height="750" alt="image" src="https://github.com/user-attachments/assets/9034b0ed-1c5f-4d6b-935e-12f18ad9787b" />
+<p align=center> PCA Variable Contribution </p>
+
+<img width="750" height="750" alt="image" src="https://github.com/user-attachments/assets/1508e712-acad-480c-bbec-c50d533dc68e" />
+<p align=center> Elbow Method for Optimal K </p>
+
+<img width="887" height="432" alt="image" src="https://github.com/user-attachments/assets/49933f0a-a37f-4180-b060-3dff8962884c" />
+K-Means Cluster Plot
+
+<img width="862" height="426" alt="image" src="https://github.com/user-attachments/assets/0c7c7aa9-2bf6-40b1-ba83-0a4e5e383c14" />
+<p align=center> ROC-AUC of Naive Bayes </p>
+
+<img width="313" height="93" alt="image" src="https://github.com/user-attachments/assets/a6e7ded4-67bf-4120-9fd7-e565dd761a5c" />
+<p align=center> Model Comparison table </p>
